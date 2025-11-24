@@ -1,0 +1,168 @@
+body{
+    background: url(%%bg%%) no-repeat center center fixed !important;
+    background-size: cover !important;
+    font-family: Arial;
+}
+
+body a, body a:hover{
+   color: white;
+   text-shadow: 0px 0px 5px rgba(0, 0, 0, 0.5);
+}
+
+.morelink{
+   background-image: url(%%aero%%);
+   background-position: 0px 0px;
+   background-size: 100% 100%;
+   border: 0;
+}
+
+.morelink:hover{
+   background-image: url(%%aero-light%%);
+   background-position: 0px 0px;
+   background-size: 100% 100%;
+   border: 0;
+}
+
+#siteTable, .sitetable .nestedlisting{
+  border-radius: 3px;
+  background: linear-gradient(180deg, rgba(0, 167, 255, 0.5) 0%, rgba(0, 120, 184, 0.5) 100%);
+  box-shadow: 1px 10px 15px rgba(0, 0, 0, 0.2), inset 0px 2px 1px rgba(255, 255, 255, 0.3), inset 0px -2px 1px rgba(0, 0, 0, 0.4);
+  width: 73%;
+}
+
+.comment{
+  border-radius: 3px;
+  background: linear-gradient(180deg, rgba(0, 167, 255, 0.5) 0%, rgba(0, 120, 184, 0.5) 100%);
+  box-shadow: 1px 10px 15px rgba(0, 0, 0, 0.2), inset 0px 2px 1px rgba(255, 255, 255, 0.3), inset 0px -2px 1px rgba(0, 0, 0, 0.4);
+  width: 53%;
+}
+
+.side, .roundfield, .drop-choices{
+  border: 0;
+  border-radius: 3px;
+  background: linear-gradient(180deg, rgba(0, 167, 255, 0.8) 0%, rgba(0, 120, 184, 0.8) 100%);
+  box-shadow: 1px 10px 15px rgba(0, 0, 0, 0.2), inset 0px 2px 1px rgba(255, 255, 255, 0.3), inset 0px -2px 1px rgba(0, 0, 0, 0.4);
+}
+
+.gold-accent, .infobar, .usertext.border .usertext-body{
+  border: 0;
+  border-radius: 3px;
+  background: linear-gradient(180deg,rgba(255, 239, 0, 0.7) 0%,rgba(236, 210, 0, 0.7) 40%,rgba(234, 197, 0, 0.7) 70%,rgba(212, 198, 0, 0.7) 100%);
+  box-shadow: 1px 10px 15px rgba(0, 0, 0, 0.2), inset 0px 2px 1px rgba(255, 255, 255, 0.3), inset 0px -2px 1px rgba(0, 0, 0, 0.4);
+}
+
+.footer{
+  border: transparent;
+  background: linear-gradient(180deg, rgba(0, 167, 255, 0.8) 0%, rgba(0, 120, 184, 0.8) 100%);
+  box-shadow: 1px 10px 15px rgba(0, 0, 0, 0.2), inset 0px 2px 1px rgba(255, 255, 255, 0.3), inset 0px -2px 1px rgba(0, 0, 0, 0.4);
+}
+
+.link .usertext-body .md{
+  border: transparent;
+  background: linear-gradient(180deg, rgba(0, 167, 255, 0.3) 0%, rgba(0, 120, 184, 0.3) 100%);
+  box-shadow: 1px 10px 15px rgba(0, 0, 0, 0.2), inset 0px 2px 1px rgba(255, 255, 255, 0.3), inset 0px -2px 1px rgba(0, 0, 0, 0.4);
+}
+
+#search input[type="text"]{
+  border: transparent;
+  background: linear-gradient(180deg,rgba(255, 255, 255, 0.3) 0%,rgba(194, 233, 255, 0.3) 100%);
+  box-shadow: 1px 10px 15px rgba(0, 0, 0, 0.2), inset 0px 2px 1px rgba(255, 255, 255, 0.3), inset 0px -2px 1px rgba(0, 0, 0, 0.4);
+}
+
+
+.new-comment .usertext-body{
+   background-color: transparent;
+   border: 0;
+}
+
+.side{
+   margin-top: 10px;
+   margin-right: 5px;
+}
+
+#header-bottom-left{
+   background-image: url(%%panel%%);
+}
+
+.width-clip, .tabmenu .choice{
+   background-image: url(%%panel-top%%);
+}
+
+.width-clip a, .width-clip a:hover{
+   color: white;
+}
+
+#sr-more-link{
+   color: white;
+}
+
+
+/* Green links */
+a, .choice, .entry .buttons li a, .domain a, .domain, .tagline a, .icon-menu a, a.author, .morelink a, .sidecontentbox .more a, .togglebutton, .yes, .tagline .submitter, .search-result-meta .submitter, .pagename a, .sr-suggestion, .bottommenu a, .commentarea .menuarea .toggle a, .dropdown.lightdrop .selected, .user a, .thing .title:visited, .thing .title:link, .thing .title:active{
+   color: #47FFAC;
+}
+
+/* Hover green links */
+a:hover, .choice:hover, .entry .buttons li a:hover, .domain a:hover, .domain:hover, .tagline a:hover, .icon-menu a:hover, a.author:hover, .morelink a:hover, .sidecontentbox .more a:hover, .togglebutton:hover, .yes:hover, .pagename a:hover, .sr-suggestion:hover, .bottommenu a:hover, .commentarea .menuarea .toggle a:hover, .dropdown.lightdrop .selected:hover, .user a:hover, .thing .title:hover{
+   color: #A3FFD2;
+}
+
+/* White links */
+.dropdown.srdrop .selected, .tagline, .sidecontentbox .title h1, .titlebox .bottom, .user, .flat-vert.title, .md, .bottommenu, .title, .commentarea .menuarea, .separator, .sr-bar .separator, .link .rank{
+   color: white;
+}
+
+
+.no, .logout a{
+   color: #FF442B;
+}
+
+.no:hover, .logout a:hover{
+   color: #FF8C7C;
+}
+
+.icon-menu a{
+   background-color: transparent;
+}
+
+#sr-more-link, #header-bottom-right{
+   background-image: url(%%panel-top%%);
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+button {
+  margin-right: 10px;
+  border-radius: 3px;
+  border: 1px solid #ddd;
+  padding: 3px 15px 3px 15px;
+  background: #f2f2f2;
+  background: -moz-linear-gradient(top, #f2f2f2 0%, #ebebeb 42%, #dddddd 47%, #cfcfcf 100%);
+  background: -webkit-linear-gradient(top, #f2f2f2 0%, #ebebeb 42%, #dddddd 47%, #cfcfcf 100%);
+  background: linear-gradient(to bottom, #f2f2f2 0%, #ebebeb 42%, #dddddd 47%, #cfcfcf 100%);
+  transition: all 0.1s ease-in;
+  border: 1px solid #707070;
+}
+
+.nub, .create{
+   display: none;
+}
+
+.arrow.up {
+    background: url(%%up%%); 
+}
+
+.arrow.upmod { 
+    background: url(%%up-active%%); 
+}
+
+.arrow.down {
+    background: url(%%down%%); 
+}
+
+.arrow.downmod { 
+    background: url(%%down-active%%); 
+}
