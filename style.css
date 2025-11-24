@@ -98,12 +98,12 @@ body a, body a:hover{
 
 
 /* Green links */
-a, .choice, .entry .buttons li a, .domain a, .domain, .tagline a, .icon-menu a, a.author, .morelink a, .sidecontentbox .more a, .togglebutton, .yes, .tagline .submitter, .search-result-meta .submitter, .pagename a, .sr-suggestion, .bottommenu a, .commentarea .menuarea .toggle a, .dropdown.lightdrop .selected, .user a, .thing .title:visited, .thing .title:link, .thing .title:active{
+a, .choice, .entry .buttons li a, .domain a, .domain, .tagline a, .icon-menu a, a.author, .morelink a, .sidecontentbox .more a, .togglebutton, .yes, .tagline .submitter, .search-result-meta .submitter, .pagename a, .sr-suggestion, .bottommenu a, .commentarea .menuarea .toggle a, .dropdown.lightdrop .selected, .user a, .thing .title:visited, .thing .title:link, .thing .title:active, .titlebox h1 a{
    color: #47FFAC;
 }
 
 /* Hover green links */
-a:hover, .choice:hover, .entry .buttons li a:hover, .domain a:hover, .domain:hover, .tagline a:hover, .icon-menu a:hover, a.author:hover, .morelink a:hover, .sidecontentbox .more a:hover, .togglebutton:hover, .yes:hover, .pagename a:hover, .sr-suggestion:hover, .bottommenu a:hover, .commentarea .menuarea .toggle a:hover, .dropdown.lightdrop .selected:hover, .user a:hover, .thing .title:hover{
+a:hover, .choice:hover, .entry .buttons li a:hover, .domain a:hover, .domain:hover, .tagline a:hover, .icon-menu a:hover, a.author:hover, .morelink a:hover, .sidecontentbox .more a:hover, .togglebutton:hover, .yes:hover, .pagename a:hover, .sr-suggestion:hover, .bottommenu a:hover, .commentarea .menuarea .toggle a:hover, .dropdown.lightdrop .selected:hover, .user a:hover, .thing .title:hover, .titlebox h1 a:hover{
    color: #A3FFD2;
 }
 
@@ -165,4 +165,5 @@ button {
 
 .arrow.downmod { 
     background: url(%%down-active%%); 
+
 }
