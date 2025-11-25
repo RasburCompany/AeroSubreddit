@@ -37,7 +37,7 @@ body a, body a:hover{
   width: 53%;
 }
 
-.side, .roundfield, .drop-choices{
+.side, .roundfield, .drop-choices, .contents{
   border: 0;
   border-radius: 3px;
   background: linear-gradient(180deg, rgba(0, 167, 255, 0.8) 0%, rgba(0, 120, 184, 0.8) 100%);
@@ -86,6 +86,7 @@ body a, body a:hover{
 
 .width-clip, .tabmenu .choice{
    background-image: url(%%panel-top%%);
+   border-radius: 4px 4px 0 0;
 }
 
 .width-clip a, .width-clip a:hover{
@@ -98,12 +99,12 @@ body a, body a:hover{
 
 
 /* Green links */
-a, .choice, .entry .buttons li a, .domain a, .domain, .tagline a, .icon-menu a, a.author, .morelink a, .sidecontentbox .more a, .togglebutton, .yes, .tagline .submitter, .search-result-meta .submitter, .pagename a, .sr-suggestion, .bottommenu a, .commentarea .menuarea .toggle a, .dropdown.lightdrop .selected, .user a, .thing .title:visited, .thing .title:link, .thing .title:active, .titlebox h1 a{
+a, .choice, .entry .buttons li a, .domain a, .domain, .tagline a, .icon-menu a, a.author, .morelink a, .sidecontentbox .more a, .togglebutton, .yes, .tagline .submitter, .search-result-meta .submitter, .pagename a, .sr-suggestion, .bottommenu a, .commentarea .menuarea .toggle a, .dropdown.lightdrop .selected, .user a, .thing .title:visited, .thing .title:link, .thing .title:active, .titlebox h1 a, .search-result :visited, .search-result :visited > mark, .md a{
    color: #47FFAC;
 }
 
 /* Hover green links */
-a:hover, .choice:hover, .entry .buttons li a:hover, .domain a:hover, .domain:hover, .tagline a:hover, .icon-menu a:hover, a.author:hover, .morelink a:hover, .sidecontentbox .more a:hover, .togglebutton:hover, .yes:hover, .pagename a:hover, .sr-suggestion:hover, .bottommenu a:hover, .commentarea .menuarea .toggle a:hover, .dropdown.lightdrop .selected:hover, .user a:hover, .thing .title:hover, .titlebox h1 a:hover{
+a:hover, .choice:hover, .entry .buttons li a:hover, .domain a:hover, .domain:hover, .tagline a:hover, .icon-menu a:hover, a.author:hover, .morelink a:hover, .sidecontentbox .more a:hover, .togglebutton:hover, .yes:hover, .pagename a:hover, .sr-suggestion:hover, .bottommenu a:hover, .commentarea .menuarea .toggle a:hover, .dropdown.lightdrop .selected:hover, .user a:hover, .thing .title:hover, .titlebox h1 a:hover, .search-result :hover, .search-result :hover > mark, .md a:hover{
    color: #A3FFD2;
 }
 
@@ -165,5 +166,20 @@ button {
 
 .arrow.downmod { 
     background: url(%%down-active%%); 
+}
 
+    .tagline .stickied-tagline, .search-result-meta .stickied-tagline{
+        color: #73ff73;
+    }
+
+    .nextprev a, .next-suggestions a{
+        background-color: #00cfff;
+    }
+    
+    .nextprev, .next-suggestions{
+        color: white;
+    }
+
+.dropdown.srdrop .selected{
+   background-image: url(%%droparrow%%);
 }
